@@ -1,0 +1,977 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Método GTG + Hipertrofia: Entrenamiento Avanzado de Hombros</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Inter", sans-serif;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        min-height: 100vh;
+        color: #333;
+        line-height: 1.6;
+      }
+
+      .container {
+        max-width: 1400px;
+        margin: 0 auto;
+        padding: 20px;
+      }
+
+      /* Header Styles */
+      .header {
+        background: rgba(255, 255, 255, 0.95);
+        border-radius: 20px;
+        padding: 60px 40px;
+        text-align: center;
+        margin-bottom: 40px;
+        box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+        backdrop-filter: blur(10px);
+      }
+
+      .header h1 {
+        font-size: 3.5rem;
+        font-weight: 700;
+        background: linear-gradient(135deg, #667eea, #764ba2);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        margin-bottom: 15px;
+      }
+
+      .header p {
+        font-size: 1.3rem;
+        color: #666;
+        font-weight: 400;
+      }
+
+      /* Intro Section */
+      .intro-section {
+        background: rgba(255, 255, 255, 0.95);
+        border-radius: 20px;
+        padding: 40px;
+        margin-bottom: 40px;
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+      }
+
+      .intro-section h2 {
+        font-size: 2.5rem;
+        font-weight: 700;
+        color: #667eea;
+        margin-bottom: 30px;
+        text-align: center;
+        border-bottom: 3px solid #667eea;
+        padding-bottom: 15px;
+      }
+
+      .methodology-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+        gap: 30px;
+        margin-top: 30px;
+      }
+
+      .methodology-card {
+        background: linear-gradient(135deg, #f8f9ff, #f0f2ff);
+        padding: 30px;
+        border-radius: 15px;
+        border-left: 5px solid #667eea;
+      }
+
+      .methodology-card h3 {
+        font-size: 1.5rem;
+        font-weight: 600;
+        color: #333;
+        margin-bottom: 15px;
+      }
+
+      .methodology-card .highlight {
+        color: #667eea;
+        font-weight: 600;
+      }
+
+      /* Table Section */
+      .table-section {
+        background: rgba(255, 255, 255, 0.95);
+        border-radius: 20px;
+        padding: 40px;
+        margin-bottom: 40px;
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+      }
+
+      .table-section h2 {
+        font-size: 2.5rem;
+        font-weight: 700;
+        color: #667eea;
+        margin-bottom: 30px;
+        text-align: center;
+      }
+
+      .enhanced-table {
+        width: 100%;
+        border-collapse: collapse;
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+      }
+
+      .enhanced-table thead {
+        background: linear-gradient(135deg, #667eea, #764ba2);
+        color: white;
+      }
+
+      .enhanced-table th {
+        padding: 20px 15px;
+        text-align: left;
+        font-weight: 600;
+        font-size: 0.95rem;
+      }
+
+      .enhanced-table tbody tr {
+        background: white;
+        border-bottom: 1px solid #f0f0f0;
+        transition: all 0.3s ease;
+      }
+
+      .enhanced-table tbody tr:hover {
+        background: linear-gradient(135deg, #f8f9ff, #f0f2ff);
+        transform: scale(1.01);
+      }
+
+      .enhanced-table td {
+        padding: 20px 15px;
+        vertical-align: top;
+      }
+
+      /* Exercise Cards Section */
+      .exercises-section {
+        background: rgba(255, 255, 255, 0.95);
+        border-radius: 20px;
+        padding: 40px;
+        margin-bottom: 40px;
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+      }
+
+      .exercises-section h2 {
+        font-size: 2.5rem;
+        font-weight: 700;
+        color: #667eea;
+        margin-bottom: 30px;
+        text-align: center;
+      }
+
+      .exercises-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+        gap: 30px;
+        margin-top: 30px;
+      }
+
+      .exercise-card {
+        background: white;
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        transition: all 0.3s ease;
+        border: 2px solid transparent;
+      }
+
+      .exercise-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+        border-color: #667eea;
+      }
+
+      .exercise-header {
+        background: linear-gradient(135deg, #667eea, #764ba2);
+        color: white;
+        padding: 25px;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .exercise-header::before {
+        content: "";
+        position: absolute;
+        top: -50%;
+        right: -50%;
+        width: 100%;
+        height: 100%;
+        background: rgba(255, 255, 255, 0.1);
+        transform: rotate(45deg);
+      }
+
+      .exercise-header h3 {
+        font-size: 1.4rem;
+        font-weight: 700;
+        margin-bottom: 5px;
+        position: relative;
+        z-index: 1;
+      }
+
+      .exercise-header .subtitle {
+        font-size: 0.9rem;
+        opacity: 0.9;
+        font-weight: 400;
+        position: relative;
+        z-index: 1;
+      }
+
+      .exercise-content {
+        padding: 30px;
+      }
+
+      .content-section {
+        margin-bottom: 25px;
+      }
+
+      .content-section:last-child {
+        margin-bottom: 0;
+      }
+
+      .content-section h4 {
+        font-size: 1.1rem;
+        font-weight: 600;
+        color: #333;
+        margin-bottom: 12px;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .content-section h4 i {
+        color: #667eea;
+        font-size: 1rem;
+      }
+
+      .content-section p {
+        color: #666;
+        font-size: 0.95rem;
+        line-height: 1.6;
+        margin-bottom: 10px;
+      }
+
+      .content-section ul {
+        list-style: none;
+        padding-left: 0;
+      }
+
+      .content-section li {
+        color: #666;
+        font-size: 0.95rem;
+        padding: 5px 0;
+        padding-left: 25px;
+        position: relative;
+      }
+
+      .content-section li::before {
+        content: "✓";
+        position: absolute;
+        left: 0;
+        color: #667eea;
+        font-weight: bold;
+      }
+
+      .highlight-box {
+        background: linear-gradient(135deg, #f8f9ff, #f0f2ff);
+        border-left: 4px solid #667eea;
+        padding: 15px;
+        border-radius: 8px;
+        margin: 15px 0;
+      }
+
+      .highlight-box strong {
+        color: #667eea;
+      }
+
+      .exercise-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 15px;
+      }
+
+      .tag {
+        background: linear-gradient(135deg, #667eea, #764ba2);
+        color: white;
+        padding: 5px 12px;
+        border-radius: 15px;
+        font-size: 0.8rem;
+        font-weight: 500;
+      }
+
+      /* Responsive Design */
+      @media (max-width: 768px) {
+        .container {
+          padding: 10px;
+        }
+
+        .header {
+          padding: 40px 20px;
+        }
+
+        .header h1 {
+          font-size: 2.5rem;
+        }
+
+        .exercises-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .methodology-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .enhanced-table {
+          font-size: 0.8rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <!-- Header -->
+      <header class="header">
+        <h1><i class="fas fa-dumbbell"></i> Método GTG + Hipertrofia</h1>
+        <p>
+          Programa de entrenamiento científico para desarrollo óptimo de hombros
+        </p>
+      </header>
+
+      <!-- Intro Section -->
+      <section class="intro-section">
+        <h2>Metodología Combinada Avanzada</h2>
+        <div class="methodology-grid">
+          <div class="methodology-card">
+            <h3>
+              Método <span class="highlight">Grease the Groove (GTG)</span>
+            </h3>
+            <p>
+              Una técnica revolucionaria que se basa en realizar repeticiones
+              frecuentes a lo largo del día, siempre lejos del fallo muscular.
+              Su objetivo principal es desarrollar fuerza neural sin acumular
+              fatiga sistémica.
+            </p>
+            <div class="highlight-box">
+              <strong>Principio fundamental:</strong> La práctica frecuente sin
+              fatiga crea adaptaciones neurales eficientes, mejorando la
+              coordinación neuromuscular y la activación de unidades motoras.
+            </div>
+          </div>
+          <div class="methodology-card">
+            <h3>Entrenamiento de <span class="highlight">Hipertrofia</span></h3>
+            <p>
+              Enfoque científico diseñado para maximizar el crecimiento del
+              tejido muscular mediante tensión mecánica controlada, estrés
+              metabólico y daño muscular progresivo.
+            </p>
+            <div class="highlight-box">
+              <strong>Elementos clave:</strong> Volumen optimizado, intensidad
+              adecuada, tiempo bajo tensión y técnicas de intensificación para
+              estimular la síntesis proteica.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Table Section -->
+      <section class="table-section">
+        <h2>Programación Semanal Detallada</h2>
+        <div style="overflow-x: auto">
+          <table class="enhanced-table">
+            <thead>
+              <tr>
+                <th><i class="fas fa-calendar-day"></i> Día</th>
+                <th><i class="fas fa-cogs"></i> Metodología</th>
+                <th><i class="fas fa-dumbbell"></i> Ejercicios</th>
+                <th><i class="fas fa-chart-bar"></i> Series x Reps</th>
+                <th><i class="fas fa-clock"></i> Descanso</th>
+                <th><i class="fas fa-sticky-note"></i> Enfoque</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Lunes</strong></td>
+                <td>GTG + Hipertrofia</td>
+                <td>
+                  • Press overhead 1 mancuerna<br />
+                  • Elevaciones laterales<br />
+                  • Remo sentado agarre amplio
+                </td>
+                <td>
+                  • GTG: 3-4 reps/brazo<br />
+                  • 3x10-12<br />
+                  • 3x12-15
+                </td>
+                <td>
+                  • Sin fatiga<br />
+                  • 90s<br />
+                  • 60s
+                </td>
+                <td>Fuerza neural + volumen</td>
+              </tr>
+              <tr>
+                <td><strong>Martes</strong></td>
+                <td>GTG Mantenimiento</td>
+                <td>
+                  • Press overhead 1 mancuerna<br />
+                  • Jalón a la cara acostado
+                </td>
+                <td>
+                  • GTG: 3-4 reps/brazo<br />
+                  • 4-6 reps
+                </td>
+                <td>
+                  • Sin fatiga<br />
+                  • Sin fatiga
+                </td>
+                <td>Práctica técnica</td>
+              </tr>
+              <tr>
+                <td><strong>Miércoles</strong></td>
+                <td>Hipertrofia Intensiva</td>
+                <td>
+                  • Press Arnold 1 mano<br />
+                  • Elevaciones laterales trampa<br />
+                  • Abrazar caderas
+                </td>
+                <td>
+                  • 4x6-8<br />
+                  • 3x10-12<br />
+                  • 3x12-15
+                </td>
+                <td>
+                  • 90-120s<br />
+                  • 60s<br />
+                  • 60s
+                </td>
+                <td>Control excéntrico</td>
+              </tr>
+              <tr>
+                <td><strong>Jueves</strong></td>
+                <td>Descanso Activo</td>
+                <td>Opcional: Ejercicios complementarios</td>
+                <td>-</td>
+                <td>-</td>
+                <td>Recuperación neural</td>
+              </tr>
+              <tr>
+                <td><strong>Viernes</strong></td>
+                <td>GTG + Potencia</td>
+                <td>
+                  • Press overhead 1 mancuerna<br />
+                  • Push Press<br />
+                  • Elevaciones frontales martillo
+                </td>
+                <td>
+                  • GTG: 3-4 reps/brazo<br />
+                  • 4x4-6<br />
+                  • 3x8-10
+                </td>
+                <td>
+                  • Sin fatiga<br />
+                  • 120s<br />
+                  • 90s
+                </td>
+                <td>Desarrollo explosivo</td>
+              </tr>
+              <tr>
+                <td><strong>Sábado</strong></td>
+                <td>Especialización Posterior</td>
+                <td>
+                  • Remo sentado agarre amplio<br />
+                  • Jalón a la cara acostado<br />
+                  • Elevaciones posteriores
+                </td>
+                <td>
+                  • 4x8-10<br />
+                  • 3x12-15<br />
+                  • 3x15-20
+                </td>
+                <td>
+                  • 90s<br />
+                  • 60s<br />
+                  • 45s
+                </td>
+                <td>Equilibrio muscular</td>
+              </tr>
+              <tr>
+                <td><strong>Domingo</strong></td>
+                <td>Descanso Completo</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>Recuperación total</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Exercise Details Section -->
+      <section class="exercises-section">
+        <h2>Guía Completa de Ejercicios</h2>
+
+        <div class="exercises-grid">
+          <!-- Exercise Card 1: Press Overhead -->
+          <div class="exercise-card">
+            <div class="exercise-header">
+              <h3>Press Overhead con Una Mancuerna</h3>
+              <p class="subtitle">
+                Ejercicio Principal GTG - Desarrollo de Fuerza Neural
+              </p>
+            </div>
+            <div class="exercise-content">
+              <div class="content-section">
+                <h4><i class="fas fa-brain"></i>Fundamento Biomecánico</h4>
+                <p>
+                  El press unilateral representa una revolución en el
+                  entrenamiento de hombros. Al eliminar la limitación bilateral,
+                  permite cargas superiores al 85% del 1RM mientras mantiene una
+                  alineación perfecta entre muñeca, codo y hombro.
+                </p>
+                <div class="highlight-box">
+                  <strong>Ventaja clave:</strong> Mayor activación del core y
+                  mejor transferencia a movimientos funcionales cotidianos.
+                </div>
+              </div>
+
+              <div class="content-section">
+                <h4>
+                  <i class="fas fa-cogs"></i>Técnica de Ejecución Perfecta
+                </h4>
+                <ul>
+                  <li>
+                    Posición inicial: Pie en posición de semi-paso, mancuerna a
+                    altura del hombro
+                  </li>
+                  <li>
+                    Core completamente contraído, respiración controlada en
+                    patrón diafragmático
+                  </li>
+                  <li>
+                    Trayectoria vertical pura, evitando cualquier desviación
+                    lateral
+                  </li>
+                  <li>
+                    Descenso controlado en 2-3 segundos, activando deltoides
+                    posterior
+                  </li>
+                  <li>
+                    Alternancia entre brazos cada serie para equilibrio neural
+                  </li>
+                </ul>
+              </div>
+
+              <div class="content-section">
+                <h4><i class="fas fa-target"></i>Aplicación GTG Específica</h4>
+                <p>
+                  Realiza 3-4 repeticiones con el 75-85% de tu 1RM,
+                  distribuyendo 6-8 series a lo largo del día. El objetivo es
+                  mantener la frescura neural mientras acumulas volumen de
+                  práctica.
+                </p>
+                <div class="highlight-box">
+                  <strong>Regla de oro:</strong> Si sientes fatiga o la técnica
+                  se degrada, detén la sesión inmediatamente.
+                </div>
+              </div>
+
+              <div class="exercise-tags">
+                <span class="tag">Fuerza Neural</span>
+                <span class="tag">Core Stability</span>
+                <span class="tag">Unilateral</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Exercise Card 2: Elevaciones Laterales Trampa -->
+          <div class="exercise-card">
+            <div class="exercise-header">
+              <h3>Elevaciones Laterales con Trampa</h3>
+              <p class="subtitle">
+                Hipertrofia Deltoides Medio - Técnica de Intensificación
+              </p>
+            </div>
+            <div class="exercise-content">
+              <div class="content-section">
+                <h4><i class="fas fa-bullseye"></i>Objetivo Específico</h4>
+                <p>
+                  Esta variante avanzada permite utilizar cargas superiores
+                  mediante un ligero momentum inicial, enfocándose después en un
+                  control excéntrico extremo para maximizar el daño muscular
+                  controlado en el deltoides medio.
+                </p>
+              </div>
+
+              <div class="content-section">
+                <h4>
+                  <i class="fas fa-dumbbell"></i>Ejecución Técnica Avanzada
+                </h4>
+                <ul>
+                  <li>
+                    Momentum inicial controlado: 10-15% del rango de movimiento
+                  </li>
+                  <li>
+                    Fase excéntrica de 4-6 segundos con resistencia progresiva
+                  </li>
+                  <li>
+                    Codos ligeramente flexionados (15-20 grados) durante todo el
+                    recorrido
+                  </li>
+                  <li>Elevación hasta altura de hombros, nunca superior</li>
+                  <li>Pausa isométrica de 1 segundo en la posición superior</li>
+                </ul>
+              </div>
+
+              <div class="content-section">
+                <h4><i class="fas fa-chart-line"></i>Progresión y Variables</h4>
+                <p>
+                  Incrementa el peso en 2.5-5% semanalmente manteniendo la
+                  calidad del control excéntrico. El tiempo bajo tensión debe
+                  ser de 6-8 segundos por repetición total.
+                </p>
+                <div class="highlight-box">
+                  <strong>Indicador de progreso:</strong> Capacidad de mantener
+                  el tempo excéntrico en todas las repeticiones de la serie.
+                </div>
+              </div>
+
+              <div class="exercise-tags">
+                <span class="tag">Hipertrofia</span>
+                <span class="tag">Control Excéntrico</span>
+                <span class="tag">Deltoides Medio</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Exercise Card 3: Remo Sentado Agarre Amplio -->
+          <div class="exercise-card">
+            <div class="exercise-header">
+              <h3>Remo Sentado con Agarre Amplio</h3>
+              <p class="subtitle">
+                Especialización Deltoides Posterior - Máxima Extensión
+              </p>
+            </div>
+            <div class="exercise-content">
+              <div class="content-section">
+                <h4>
+                  <i class="fas fa-award"></i>Ventaja Biomecánica Superior
+                </h4>
+                <p>
+                  Supera al fly invertido tradicional al permitir un mayor rango
+                  de extensión del húmero y la posibilidad de utilizar cargas
+                  progresivas sin las limitaciones del brazo de palanca
+                  extendido.
+                </p>
+                <div class="highlight-box">
+                  <strong>Diferenciador clave:</strong> Permite trabajar el
+                  deltoides posterior en su función primaria de extensión
+                  horizontal.
+                </div>
+              </div>
+
+              <div class="content-section">
+                <h4>
+                  <i class="fas fa-crosshairs"></i>Técnica de Activación
+                  Selectiva
+                </h4>
+                <ul>
+                  <li>Agarre 1.5 veces más amplio que la anchura de hombros</li>
+                  <li>
+                    Codos elevados al nivel de los hombros durante todo el
+                    recorrido
+                  </li>
+                  <li>Retracción escapular previa al inicio del movimiento</li>
+                  <li>Trayectoria hacia atrás y ligeramente hacia arriba</li>
+                  <li>
+                    Contracción isométrica de 2-3 segundos en posición final
+                  </li>
+                </ul>
+              </div>
+
+              <div class="content-section">
+                <h4><i class="fas fa-microscope"></i>Análisis de Activación</h4>
+                <p>
+                  Este patrón de movimiento genera una activación del deltoides
+                  posterior superior al 80% según estudios electromiográficos,
+                  comparado con el 60-65% del fly invertido tradicional.
+                </p>
+              </div>
+
+              <div class="exercise-tags">
+                <span class="tag">Deltoides Posterior</span>
+                <span class="tag">Extensión Horizontal</span>
+                <span class="tag">Carga Progresiva</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Exercise Card 4: Press Arnold -->
+          <div class="exercise-card">
+            <div class="exercise-header">
+              <h3>Press Arnold con Una Mano</h3>
+              <p class="subtitle">
+                Hipertrofia Deltoides Anterior - Movimiento Integral
+              </p>
+            </div>
+            <div class="exercise-content">
+              <div class="content-section">
+                <h4>
+                  <i class="fas fa-sync-alt"></i>Beneficio del Patrón Rotacional
+                </h4>
+                <p>
+                  La combinación de rotación externa con press vertical crea un
+                  estímulo único para el deltoides anterior, trabajando tanto en
+                  su función de flexión como de rotación del húmero.
+                </p>
+              </div>
+
+              <div class="content-section">
+                <h4>
+                  <i class="fas fa-route"></i>Secuencia de Movimiento Completa
+                </h4>
+                <ul>
+                  <li>
+                    Inicio: Mancuerna en posición de curl, palma hacia el cuerpo
+                  </li>
+                  <li>
+                    Fase 1: Rotación externa gradual durante los primeros 30
+                    grados
+                  </li>
+                  <li>
+                    Fase 2: Press vertical con palma completamente pronada
+                  </li>
+                  <li>
+                    Descenso: Inversión controlada del patrón de movimiento
+                  </li>
+                  <li>
+                    Tempo: 3 segundos subida, 1 segundo arriba, 3 segundos
+                    bajada
+                  </li>
+                </ul>
+              </div>
+
+              <div class="content-section">
+                <h4>
+                  <i class="fas fa-muscle"></i>Estimulación Muscular Integral
+                </h4>
+                <p>
+                  Este ejercicio activa no solo el deltoides anterior, sino
+                  también estabilizadores profundos del hombro y músculos del
+                  manguito rotador, proporcionando un desarrollo más completo.
+                </p>
+                <div class="highlight-box">
+                  <strong>Tiempo bajo tensión óptimo:</strong> 7-8 segundos por
+                  repetición para maximizar la hipertrofia.
+                </div>
+              </div>
+
+              <div class="exercise-tags">
+                <span class="tag">Deltoides Anterior</span>
+                <span class="tag">Rotación</span>
+                <span class="tag">Estabilización</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Exercise Card 5: Push Press -->
+          <div class="exercise-card">
+            <div class="exercise-header">
+              <h3>Push Press Explosivo</h3>
+              <p class="subtitle">
+                Desarrollo de Potencia - Transferencia Atlética
+              </p>
+            </div>
+            <div class="exercise-content">
+              <div class="content-section">
+                <h4><i class="fas fa-bolt"></i>Fundamento de Potencia</h4>
+                <p>
+                  El push press desarrolla la capacidad de generar fuerza
+                  rápidamente, utilizando la cadena cinética completa desde las
+                  piernas hasta los brazos. Es esencial para la transferencia
+                  atlética y funcional.
+                </p>
+              </div>
+
+              <div class="content-section">
+                <h4><i class="fas fa-rocket"></i>Técnica de Explosividad</h4>
+                <ul>
+                  <li>
+                    Flexión inicial de rodillas: 10-15 grados, activación glútea
+                  </li>
+                  <li>
+                    Extensión explosiva de piernas con transferencia inmediata a
+                    brazos
+                  </li>
+                  <li>Aceleración continua durante toda la fase concéntrica</li>
+                  <li>
+                    Extensión completa de brazos con estabilización activa
+                  </li>
+                  <li>
+                    Descenso controlado para preparar siguiente repetición
+                  </li>
+                </ul>
+              </div>
+
+              <div class="content-section">
+                <h4>
+                  <i class="fas fa-tachometer-alt"></i>Variables de Rendimiento
+                </h4>
+                <p>
+                  Permite utilizar cargas 15-25% superiores al press estricto,
+                  desarrollando potencia específica de hombros y mejorando la
+                  coordinación intermuscular.
+                </p>
+                <div class="highlight-box">
+                  <strong>Métrica clave:</strong> Velocidad de barra en fase
+                  concéntrica debe mantenerse >0.5 m/s.
+                </div>
+              </div>
+
+              <div class="exercise-tags">
+                <span class="tag">Potencia</span>
+                <span class="tag">Cadena Cinética</span>
+                <span class="tag">Explosividad</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Exercise Card 6: Jalón a la Cara -->
+          <div class="exercise-card">
+            <div class="exercise-header">
+              <h3>Jalón a la Cara Acostado</h3>
+              <p class="subtitle">Fortalecimiento Rotadores - Eslabón Débil</p>
+            </div>
+            <div class="exercise-content">
+              <div class="content-section">
+                <h4>
+                  <i class="fas fa-shield-alt"></i>Función Preventiva y
+                  Correctiva
+                </h4>
+                <p>
+                  Este ejercicio aborda específicamente las debilidades típicas
+                  del manguito rotador y deltoides posterior, músculos
+                  frecuentemente subdesarrollados que limitan el rendimiento y
+                  aumentan el riesgo de lesión.
+                </p>
+              </div>
+
+              <div class="content-section">
+                <h4><i class="fas fa-bed"></i>Técnica en Posición Acostada</h4>
+                <ul>
+                  <li>
+                    Posición: Decúbito prono en banco, brazos colgando
+                    verticalmente
+                  </li>
+                  <li>
+                    Trayectoria: Desde extensión completa hacia la cara con
+                    rotación externa
+                  </li>
+                  <li>
+                    Énfasis en la rotación externa del hombro en los últimos
+                    grados
+                  </li>
+                  <li>Contracción máxima de romboides y deltoides posterior</li>
+                  <li>Movimiento lento y controlado en ambas fases</li>
+                </ul>
+              </div>
+
+              <div class="content-section">
+                <h4><i class="fas fa-balance-scale"></i>Equilibrio Muscular</h4>
+                <p>
+                  Contrarresta el patrón dominante de rotación interna
+                  desarrollado por ejercicios de press, restaurando el
+                  equilibrio funcional del complejo del hombro.
+                </p>
+                <div class="highlight-box">
+                  <strong>Ratio ideal:</strong> 3:1 entre trabajo de press y
+                  trabajo de rotación externa para equilibrio óptimo.
+                </div>
+              </div>
+
+              <div class="exercise-tags">
+                <span class="tag">Manguito Rotador</span>
+                <span class="tag">Prevención</span>
+                <span class="tag">Rotación Externa</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Exercise Card 7: Abrazar Caderas -->
+          <div class="exercise-card">
+            <div class="exercise-header">
+              <h3>Abrazar Caderas con Mancuernas</h3>
+              <p class="subtitle">
+                Ejercicio de Baja Tensión - Salud Articular
+              </p>
+            </div>
+            <div class="exercise-content">
+              <div class="content-section">
+                <h4><i class="fas fa-heart"></i>Filosofía de Baja Tensión</h4>
+                <p>
+                  Diseñado específicamente para personas con molestias en
+                  ejercicios de press tradicionales. Proporciona estímulo
+                  muscular efectivo sin comprometer la integridad articular del
+                  hombro.
+                </p>
+              </div>
+
+              <div class="content-section">
+                <h4>
+                  <i class="fas fa-hands"></i>Patrón de Movimiento Terapéutico
+                </h4>
+                <ul>
+                  <li>
+                    Posición: Decúbito supino, mancuernas apoyadas en caderas
+                  </li>
+                  <li>Trayectoria: Movimiento de aducción horizontal amplia</li>
+                  <li>Ángulo de abducción: 45 grados respecto al torso</li>
+                  <li>Sin carga axial sobre la articulación glenohumeral</li>
+                  <li>
+                    Ritmo lento y controlado, enfoque en la conexión
+                    mente-músculo
+                  </li>
+                </ul>
+              </div>
+
+              <div class="content-section">
+                <h4><i class="fas fa-user-md"></i>Aplicación Terapéutica</h4>
+                <p>
+                  Ideal para fases de recuperación, calentamiento específico o
+                  como alternativa para personas con limitaciones articulares.
+                  Mantiene el estímulo de entrenamiento sin exacerbar problemas
+                  existentes.
+                </p>
+                <div class="highlight-box">
+                  <strong>Indicación principal:</strong> Dolor o molestias en
+                  press tradicional, síndrome de pinzamiento subacromialte.
+                </div>
+              </div>
+
+              <div class="exercise-tags">
+                <span class="tag">Baja Tensión</span>
+                <span class="tag">Terapéutico</span>
+                <span class="tag">Joint-Friendly</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>
